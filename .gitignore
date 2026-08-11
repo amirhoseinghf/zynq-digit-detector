@@ -1,0 +1,35 @@
+# Vivado project-generated (regenerated from .xpr)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+tmp_edit_project.*/
+webtalk*
+*.jou
+*.log
+*.str
+.Xil/
+vivado*.jou
+vivado*.log
+usage_statistics_webtalk.*
+
+# Vivado IP packaging temp
+xgui/
+component.xml.bak
+
+# SDK/Vitis workspace metadata (regenerated on Export Hardware/Launch SDK)
+.metadata/
+RemoteSystemsTempFiles/
+*_hw_platform_*/
+
+# SDK/Vitis build output (per-application; keep src/ only)
+**/Debug/
+**/Release/
+**/*.elf
+**/*.bit
+**/*.bin
+
+# OS junk
+.DS_Store
+Thumbs.db
